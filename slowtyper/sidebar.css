@@ -1,0 +1,242 @@
+#aft-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 280px;
+  height: 100vh;
+  background: #1c1c1c;
+  border-left: 1px solid #333;
+  z-index: 2147483646;
+  font-family: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, monospace;
+  font-size: 12px;
+  color: #ccc;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -4px 0 20px rgba(0,0,0,0.4);
+}
+
+#aft-sidebar.collapsed {
+  width: 0;
+  overflow: hidden;
+  border: none;
+}
+
+#aft-sidebar-header {
+  padding: 10px 12px;
+  border-bottom: 1px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+#aft-sidebar-title {
+  font-weight: 600;
+  color: #e8e8e8;
+  letter-spacing: 0.5px;
+}
+
+#aft-toggle {
+  background: none;
+  border: 1px solid #444;
+  color: #888;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+#aft-toggle:hover {
+  color: #ccc;
+  border-color: #555;
+}
+
+#aft-sidebar-body {
+  padding: 12px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  flex: 1;
+  min-height: 0;
+}
+
+#aft-sidebar-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+#aft-sidebar-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+#aft-sidebar-body::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}
+
+#aft-text {
+  width: 100%;
+  min-height: 100px;
+  max-height: 200px;
+  padding: 8px 10px;
+  background: #0d0d0d;
+  border: 1px solid #333;
+  color: #e0e0e0;
+  font-family: inherit;
+  font-size: 12px;
+  resize: none;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+#aft-text:focus {
+  outline: none;
+  border-color: #555;
+}
+
+#aft-speed-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+#aft-speed-row label {
+  flex-shrink: 0;
+  color: #999;
+}
+
+#aft-speed {
+  width: 60px;
+  padding: 4px 6px;
+  background: #0d0d0d;
+  border: 1px solid #333;
+  color: #e0e0e0;
+  font-family: inherit;
+}
+
+#aft-checkboxes {
+  margin-bottom: 12px;
+}
+
+#aft-checkboxes label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  color: #999;
+}
+
+#aft-checkboxes input {
+  width: 12px;
+  height: 12px;
+}
+
+#aft-progress-wrap {
+  margin-bottom: 12px;
+}
+
+#aft-progress-bar {
+  height: 12px;
+  background: #0d0d0d;
+  border: 1px solid #333;
+  overflow: hidden;
+  margin-bottom: 4px;
+}
+
+#aft-progress-fill {
+  height: 100%;
+  background: #4a4a4a;
+  width: 0%;
+  transition: width 0.15s;
+}
+
+#aft-progress-text {
+  font-size: 11px;
+  color: #666;
+}
+
+#aft-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+#aft-start, #aft-pause, #aft-stop {
+  padding: 6px 12px;
+  border: 1px solid #333;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 11px;
+}
+
+#aft-start {
+  background: #2a2a2a;
+  color: #e0e0e0;
+}
+
+#aft-start:hover:not(:disabled) {
+  background: #333;
+}
+
+#aft-pause {
+  background: #2a2a2a;
+  color: #e0e0e0;
+}
+
+#aft-pause:hover:not(:disabled) {
+  background: #333;
+}
+
+#aft-stop {
+  background: #2a2a2a;
+  color: #c44;
+}
+
+#aft-stop:hover:not(:disabled) {
+  background: #3a2020;
+}
+
+#aft-start:disabled, #aft-pause:disabled, #aft-stop:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+#aft-status {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #666;
+}
+
+#aft-tab {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 80px;
+  padding: 12px 8px;
+  margin: 0;
+  background: #1c1c1c;
+  border: 1px solid #333;
+  border-right: none;
+  border-radius: 6px 0 0 6px;
+  cursor: pointer;
+  z-index: 2147483645;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  font-family: inherit;
+  font-size: 11px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  letter-spacing: 2px;
+  line-height: 1.4;
+}
+
+#aft-tab:hover {
+  color: #ccc;
+  background: #252525;
+}
+
+#aft-sidebar:not(.collapsed) ~ #aft-tab {
+  display: none;
+}

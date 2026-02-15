@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Autofrickingtyper",
+  "version": "1.0.0",
+  "description": "Types text into Google Docs for you. Paste, configure speed, hit Start.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://docs.google.com/document/*"],
+      "js": ["content.js"],
+      "css": ["sidebar.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
