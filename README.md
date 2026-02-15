@@ -27,7 +27,7 @@ Types text into Google Docs for you. Paste, configure speed, hit Start.
 
 No data is collected. Extension runs only on docs.google.com/document/*.
 
-#FRICK THE GOOGLE CHROME WEB STORE I DONT WANT TO PAY $5 TO PUT THIS ON IT.
+## FRICK THE GOOGLE CHROME WEB STORE I DONT WANT TO PAY $5 TO PUT THIS ON IT.
 
 ## License
 
